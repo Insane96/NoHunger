@@ -42,3 +42,6 @@ run-server/
 
 ### Claude ###
 .claude/
+
+# Claude reports
+report_*.md
