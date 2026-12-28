@@ -1,4 +1,4 @@
-# Upcoming
+# 2.1.1.1
 * Fixed How Did We Get Here? requiring Hunger to be the last effect obtained, as it's converted to Weakness: Weakness now counts as Hunger for advancements requiring effects
 
 # 2.1.1.0
