@@ -1,3 +1,6 @@
+# Upcoming
+* Fixed How Did We Get Here? requiring Hunger to be the last effect obtained, as it's converted to Weakness: Weakness now counts as Hunger for advancements requiring effects
+
 # 2.1.1.0
 * Eating a food that heals over time no longer replaces the health left to regenerate when it's higher than what the new food heals (e.g. eating a small meal after a big one no longer wastes part of the regeneration)
 * The health left to regenerate is no longer lost when leaving the End (it's still lost on death)
